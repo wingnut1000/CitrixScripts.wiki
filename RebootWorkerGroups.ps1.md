@@ -17,7 +17,7 @@ Get-Help RebootWorkerGroups
 Here is a snippet of the help section
 ```powershell
 <#
-      .SYNOPSIS
+     .SYNOPSIS
         Reboots Xenapp servers within worker groups on a XenApp 6.5 farm.
     
     .DESCRIPTION
